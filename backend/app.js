@@ -66,6 +66,10 @@ app.use("/api/v1/user", userRouter);
 app.use("/api/v1/appointment", appointmentRouter);
 app.use("/api/v1/payment", paymentRouter);
 
+// AI chat route (OpenAI proxy)
+import aiRouter from "./router/aiRouter.js";
+app.use("/api/v1/ai", aiRouter);
+
 dbConnection();
 
 app.use(errorMiddleware);

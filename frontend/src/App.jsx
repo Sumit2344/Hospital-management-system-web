@@ -16,6 +16,7 @@ import Profile from "./Pages/Profile";
 import MedicineStore from "./Pages/MedicineStore";
 import EmergencyCare from "./Pages/EmergencyCare";
 import { API_URL } from "./api";
+import ChatVoice from "./components/ChatVoice";
 const App = () => {
   const { isAuthenticated, setIsAuthenticated, setUser } =
     useContext(Context);
@@ -52,6 +53,7 @@ const App = () => {
           <Route path="/emergency" element={<EmergencyCare />} />
           <Route path="/register" element={<Register />} />
           <Route path="/login" element={<Login />} />
+          <Route path="/chat" element={<ChatVoice />} />
         </Routes>
         <Footer />
         <ToastContainer position="top-center" />
